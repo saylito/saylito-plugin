@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "saylito": {
+      "type": "http",
+      "url": "https://saylito.com/api/mcp/"
+    }
+  }
+}

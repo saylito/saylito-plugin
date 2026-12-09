@@ -1,0 +1,21 @@
+{
+  "name": "saylito",
+  "displayName": "Saylito",
+  "version": "1.0.0",
+  "description": "Find the American English sounds you may mix up and practice one sound pair for five minutes: the answers come from Saylito's pronunciation pages, with a link to hear each word in a model voice and read it aloud.",
+  "author": {
+    "name": "Saylito",
+    "email": "hello@saylito.com",
+    "url": "https://saylito.com"
+  },
+  "homepage": "https://saylito.com/about/#connector",
+  "privacyPolicyUrl": "https://saylito.com/privacy/",
+  "repository": "https://github.com/saylito/saylito-plugin",
+  "license": "MIT",
+  "keywords": [
+    "pronunciation",
+    "american english",
+    "accent",
+    "minimal pairs"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "saylito",
+  "owner": {
+    "name": "Saylito",
+    "email": "hello@saylito.com"
+  },
+  "metadata": {
+    "description": "Saylito for Claude: American English pronunciation from Saylito's pages."
+  },
+  "plugins": [
+    {
+      "name": "saylito",
+      "source": "./",
+      "description": "Which American English sounds you may mix up, and a 5-minute drill for one sound pair, from Saylito's pages.",
+      "version": "1.0.0"
+    }
+  ]
+}
